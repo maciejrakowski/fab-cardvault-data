@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "kickback-1",
+  "name": "Kickback",
+  "objectType": "deck-card",
+  "cardType": "regular",
+  "cores": [
+    {
+      "position": 10,
+      "name": "Kickback",
+      "pitch": 1,
+      "chi": null,
+      "color": "red",
+      "cost": 0,
+      "power": 3,
+      "defense": 3,
+      "life": null,
+      "intellect": null,
+      "typeLine": "Assassin Mechanologist Action - Attack",
+      "traitLine": null,
+      "classes": [
+        "Assassin",
+        "Mechanologist"
+      ],
+      "talents": [],
+      "types": [
+        "Action"
+      ],
+      "subtypes": [
+        "Attack"
+      ],
+      "text": {
+        "markup": "**Boost**{br}**Stealth**",
+        "plain": "Boost\nStealth"
+      }
+    }
+  ],
+  "legality": {
+    "cc": {
+      "status": "not-legal",
+      "reason": "programmatic_legality"
+    },
+    "blitz": {
+      "status": "not-legal",
+      "reason": "programmatic_legality"
+    },
+    "commoner": {
+      "status": "not-legal",
+      "reason": "programmatic_legality"
+    },
+    "silver-age": {
+      "status": "not-legal",
+      "reason": "programmatic_legality"
+    },
+    "living-legend": {
+      "status": "not-legal",
+      "reason": "programmatic_legality"
+    },
+    "upf": {
+      "status": "not-legal",
+      "reason": "programmatic_legality"
+    }
+  },
+  "rulings": [],
+  "printings": [
+    {
+      "id": "OBK074",
+      "code": "OBK074",
+      "language": "en",
+      "set": "OBK",
+      "setNumber": 74,
+      "edition": null,
+      "rarity": "rare",
+      "isMarvel": false,
+      "layout": "regular",
+      "product": "outbreak",
+      "releaseDate": "2027-02-12",
+      "isDefault": false,
+      "isPublished": true,
+      "publishedAt": "2027-01-30T06:00:00+13:00",
+      "notes": [],
+      "faces": [
+        {
+          "id": "OBK074",
+          "side": "front",
+          "position": 10,
+          "orientation": "vertical",
+          "language": "en",
+          "name": "Kickback",
+          "typeLine": "Assassin Mechanologist Action - Attack",
+          "traitLine": null,
+          "text": {
+            "markup": "**Boost**{br} **Stealth**",
+            "plain": "Boost\n Stealth",
+            "html": "<p><strong>Boost</strong></p>\n<p><strong>Stealth</strong></p>\n"
+          },
+          "flavorText": null,
+          "stats": {
+            "pitch": "1",
+            "cost": "0",
+            "power": "3",
+            "defense": "3",
+            "life": null,
+            "intellect": null
+          },
+          "printedCode": "OBK074",
+          "printedLanguageCode": "en",
+          "printedYear": "2026",
+          "artist": "Tomasz Jedruszek",
+          "rarityMark": "rare-dot",
+          "finish": "regular",
+          "artType": "regular",
+          "border": "black",
+          "frame": "mechanologist",
+          "frameStyle": "assassin",
+          "watermark": [],
+          "message": null,
+          "images": {
+            "small": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/small/OBK074.webp",
+            "normal": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/normal/OBK074.webp",
+            "large": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK074.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "OBK074-CF",
+      "code": "OBK074",
+      "language": "en",
+      "set": "OBK",
+      "setNumber": 74,
+      "edition": null,
+      "rarity": "rare",
+      "isMarvel": false,
+      "layout": "regular",
+      "product": "outbreak",
+      "releaseDate": "2027-02-12",
+      "isDefault": false,
+      "isPublished": true,
+      "publishedAt": "2027-01-30T06:00:00+13:00",
+      "notes": [],
+      "faces": [
+        {
+          "id": "OBK074-CF",
+          "side": "front",
+          "position": 10,
+          "orientation": "vertical",
+          "language": "en",
+          "name": "Kickback",
+          "typeLine": "Assassin Mechanologist Action - Attack",
+          "traitLine": null,
+          "text": {
+            "markup": "**Boost**. **Stealth**",
+            "plain": "Boost. Stealth",
+            "html": "<p><strong>Boost</strong>. <strong>Stealth</strong></p>\n"
+          },
+          "flavorText": null,
+          "stats": {
+            "pitch": "1",
+            "cost": "0",
+            "power": "3",
+            "defense": "3",
+            "life": null,
+            "intellect": null
+          },
+          "printedCode": "OBK074",
+          "printedLanguageCode": "en",
+          "printedYear": "2026",
+          "artist": "Tomasz Jedruszek",
+          "rarityMark": "rare-dot",
+          "finish": "cold-foil",
+          "artType": "extended-art",
+          "border": "black",
+          "frame": "mechanologist",
+          "frameStyle": "assassin",
+          "watermark": [],
+          "message": null,
+          "images": {
+            "small": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/small/OBK074-CF.webp",
+            "normal": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/normal/OBK074-CF.webp",
+            "large": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OBK074-CF.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "derived": {
+    "keywords": [
+      "Boost",
+      "Stealth"
+    ],
+    "editions": {}
+  },
+  "source": {
+    "kind": "api",
+    "fetchedAt": "2026-12-30T21:41:57Z",
+    "rawSha256": "792b3f7a6d319ff38683b8dcc0b39f3b0b0a397ff29ae21515ec2eea49ca925a",
+    "updatedAt": "2026-10-08T15:49:34.287697+13:00"
+  }
+}

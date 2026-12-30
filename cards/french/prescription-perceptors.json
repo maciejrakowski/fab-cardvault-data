@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "prescription-perceptors",
+  "language": "fr",
+  "name": "Percepteurs sur ordonnance",
+  "cores": [
+    {
+      "position": 10,
+      "name": "Percepteurs sur ordonnance",
+      "typeLine": "Mécanologue / Ranger Équipement - Tête",
+      "classes": [
+        "Mécanologue",
+        "Ranger"
+      ],
+      "types": [
+        "Équipement"
+      ],
+      "subtypes": [
+        "Tête"
+      ],
+      "text": {
+        "markup": "**Action** -- Détruisez cette carte : **soignez** une maladie Inertie que vous contrôlez. **Encore une fois** _(Détruisez-la.)_",
+        "plain": "Action -- Détruisez cette carte : soignez une maladie Inertie que vous contrôlez. Encore une fois _(Détruisez-la.)_",
+        "html": "<p><strong>Action</strong> — Détruisez cette carte : <strong>soignez</strong> une maladie Inertie que vous contrôlez. <strong>Encore une fois</strong> <em>(Détruisez-la.)</em></p>\n"
+      }
+    }
+  ],
+  "printings": [
+    {
+      "id": "FR_OBK239",
+      "code": "OBK239",
+      "language": "fr",
+      "set": "OBK",
+      "setNumber": 239,
+      "edition": null,
+      "rarity": "common",
+      "isMarvel": false,
+      "layout": "regular",
+      "product": "outbreak-fr",
+      "releaseDate": "2027-02-12",
+      "isDefault": false,
+      "isPublished": true,
+      "publishedAt": "2027-01-30T06:00:00+13:00",
+      "notes": [],
+      "faces": [
+        {
+          "id": "FR_OBK239",
+          "side": "front",
+          "position": 10,
+          "orientation": "vertical",
+          "language": "fr",
+          "name": "Percepteurs sur ordonnance",
+          "typeLine": "Mécanologue / Ranger Équipement - Tête",
+          "traitLine": null,
+          "text": {
+            "markup": "**Action** -- Détruisez cette carte : **soignez** une maladie Inertie que vous contrôlez. **Encore une fois** _(Détruisez-la.)_",
+            "plain": "Action -- Détruisez cette carte : soignez une maladie Inertie que vous contrôlez. Encore une fois _(Détruisez-la.)_",
+            "html": "<p><strong>Action</strong> — Détruisez cette carte : <strong>soignez</strong> une maladie Inertie que vous contrôlez. <strong>Encore une fois</strong> <em>(Détruisez-la.)</em></p>\n"
+          },
+          "flavorText": null,
+          "stats": {
+            "pitch": null,
+            "cost": null,
+            "power": null,
+            "defense": "0",
+            "life": null,
+            "intellect": null
+          },
+          "printedCode": "OBK239",
+          "printedLanguageCode": "fr",
+          "printedYear": "2026",
+          "artist": "Dzulfikar Aliy",
+          "rarityMark": "common-dot",
+          "finish": "regular",
+          "artType": "regular",
+          "border": "black",
+          "frame": "equipment",
+          "frameStyle": null,
+          "watermark": [],
+          "message": null,
+          "images": {
+            "small": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/small/FR_OBK239.webp",
+            "normal": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/normal/FR_OBK239.webp",
+            "large": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FR_OBK239.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "derived": {
+    "editions": {}
+  }
+}

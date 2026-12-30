@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "prescription-pulmonic",
+  "language": "fr",
+  "name": "Pulmonique sur ordonnance",
+  "cores": [
+    {
+      "position": 10,
+      "name": "Pulmonique sur ordonnance",
+      "typeLine": "Mécanologue / Ranger Équipement - Torse",
+      "classes": [
+        "Mécanologue",
+        "Ranger"
+      ],
+      "types": [
+        "Équipement"
+      ],
+      "subtypes": [
+        "Torse"
+      ],
+      "text": {
+        "markup": "**Action** -- Détruisez cette carte : **soignez** une maladie Variole hématoputréfiante que vous contrôlez. **Encore une fois** _(Détruisez-la.)_",
+        "plain": "Action -- Détruisez cette carte : soignez une maladie Variole hématoputréfiante que vous contrôlez. Encore une fois _(Détruisez-la.)_",
+        "html": "<p><strong>Action</strong> — Détruisez cette carte : <strong>soignez</strong> une maladie Variole hématoputréfiante que vous contrôlez. <strong>Encore une fois</strong> <em>(Détruisez-la.)</em></p>\n"
+      }
+    }
+  ],
+  "printings": [
+    {
+      "id": "FR_OBK240",
+      "code": "OBK240",
+      "language": "fr",
+      "set": "OBK",
+      "setNumber": 240,
+      "edition": null,
+      "rarity": "common",
+      "isMarvel": false,
+      "layout": "regular",
+      "product": "outbreak-fr",
+      "releaseDate": "2027-02-12",
+      "isDefault": false,
+      "isPublished": true,
+      "publishedAt": "2027-01-30T06:00:00+13:00",
+      "notes": [],
+      "faces": [
+        {
+          "id": "FR_OBK240",
+          "side": "front",
+          "position": 10,
+          "orientation": "vertical",
+          "language": "fr",
+          "name": "Pulmonique sur ordonnance",
+          "typeLine": "Mécanologue / Ranger Équipement - Torse",
+          "traitLine": null,
+          "text": {
+            "markup": "**Action** -- Détruisez cette carte : **soignez** une maladie Variole hématoputréfiante que vous contrôlez. **Encore une fois** _(Détruisez-la.)_",
+            "plain": "Action -- Détruisez cette carte : soignez une maladie Variole hématoputréfiante que vous contrôlez. Encore une fois _(Détruisez-la.)_",
+            "html": "<p><strong>Action</strong> — Détruisez cette carte : <strong>soignez</strong> une maladie Variole hématoputréfiante que vous contrôlez. <strong>Encore une fois</strong> <em>(Détruisez-la.)</em></p>\n"
+          },
+          "flavorText": null,
+          "stats": {
+            "pitch": null,
+            "cost": null,
+            "power": null,
+            "defense": "0",
+            "life": null,
+            "intellect": null
+          },
+          "printedCode": "OBK240",
+          "printedLanguageCode": "fr",
+          "printedYear": "2026",
+          "artist": "Nino Setiawan",
+          "rarityMark": "common-dot",
+          "finish": "regular",
+          "artType": "regular",
+          "border": "black",
+          "frame": "equipment",
+          "frameStyle": null,
+          "watermark": [],
+          "message": null,
+          "images": {
+            "small": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/small/FR_OBK240.webp",
+            "normal": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/normal/FR_OBK240.webp",
+            "large": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FR_OBK240.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "derived": {
+    "editions": {}
+  }
+}

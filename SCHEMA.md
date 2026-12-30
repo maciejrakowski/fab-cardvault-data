@@ -20,7 +20,7 @@ index.json                   slug -> name, pitch, languages, print ids, source
 `{name-slug}` otherwise (`malice-domina-of-the-dead`).
 
 Language folders: `chinese`, `dutch`, `french`, `german`, `italian`, `japanese`, `korean`,
-`polish`, `portuguese`, `russian`, `spanish`, `thai`. An unknown language code is used as the
+`maori`, `polish`, `portuguese`, `russian`, `spanish`, `thai`. An unknown language code is used as the
 folder name as-is.
 
 ## General rules
@@ -74,7 +74,7 @@ empty); card-level data in Card Vault is in English.
 
 Fixed keys, always all present: `cc` (Classic Constructed), `blitz`, `commoner`, `silver-age`,
 `living-legend`, `upf` (Ultimate Pit Fight). Each is `{ "status", "reason" }`; `status` is the
-source value with spaces as dashes (`legal`, `not-legal`, ...). A format Card Vault adds later is
+source value with spaces as dashes (`legal`, `not-legal`, `banned`, `restricted`, ...). A format Card Vault adds later is
 included under its slugified name.
 
 Note: `not-legal` with reason `programmatic_legality` is computed by LSS (for example an adult
